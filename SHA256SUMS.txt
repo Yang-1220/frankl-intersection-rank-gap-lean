@@ -1,7 +1,7 @@
-579330da4a1806d9cbf695018e5e0309547428ec58ebe2a4d72d8c0796416551  ./CITATION.cff
-7cf0cba27f2348a136e65175685a3532cd6f616ee8d6181271cd9f94b5d1b396  ./README.md
+6422f214b07be78f41287724f14b53a240eb4dce659374fc63ce025801e26bac  ./CITATION.cff
+5246e3b18e6f3356e1d045a13d8dbca2d507ac8bafc22fb38c57514b55a78b25  ./README.md
 fdd839350d1f9f657e79c19d95972362b30c270cbdf4de9793822447966fcf0a  ./lean/IntersectionRankGapLocalized.lean
-9a55fa280394e68f9c64cc341107c364ddda3cb1cd73481d89260a3069079f5e  ./paper.pdf
+3d249310ee85598aefccf972c754d5c7e89165ddeceddab207d3ce52c925b700  ./paper.pdf
 58b29e854e18a67ca8732ad58f9daafc6778287f8201e443e67ce515ed97d350  ./proof/Frankl-Intersection-Rank-Gap-Theorem.md
 fe52d8f1655f8ba1d9746da7854170fff17b5a1ae4ca50e1335de7364fa456cc  ./proof/Localized-Extension.md
 4dc1e1180ae1b215127c26fef7e69d8cf73d78abb55969ff9e56c4cef924e902  ./proof/Sparse-Nonmodular-Sharp-Rank-Gap-Examples.md
