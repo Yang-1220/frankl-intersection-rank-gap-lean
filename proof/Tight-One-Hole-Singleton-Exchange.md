@@ -1,0 +1,21 @@
+# A genuine exact-cap nonlinear exchange for the one-hole singleton
+
+Private arbitrary-size mathematical result, 16 December 2026 UTC. Companion to exact-cap missing-meet obstruction `Exact-Caps-Meet-Completion-Obstruction.md` SHA `5ad7397b094131d9d4726bde9371971199711a3909ec61676cf3826a70e68e43`. A positive reduction in a genuine restricted case. No unrestricted Frankl proof, originality/Lean assertion, publication, or original-file update.
+
+**Theorem.** Let F be a finite true UC family of distinct rows including literal empty, and y an actual label whose singleton is missing. Suppose every nonempty genuine y-free row \(A\in F\) already has \(A+y\in F\), equivalently only the missing {y} need be added to make literal y-adjoining a stability operation on all rows. Let \(w>0\) be any inclusion-isotone law with \(p_y\le 1/2\). Then exactly one of the following types holds.
+
+1. Every genuine y-bearing row is \(A+y\) for one nonempty actual y-free A. Erasing y and giving each nonempty true exterior A the mass \(w(A)+w(A+y)\), and true empty its old mass, gives a genuine positive isotone law with **every retained marginal identical**. There is no extra y-bearing row.
+2. There is exactly one actual y-bearing extra row Q whose y-free counterpart is absent, of old weight exactly \(w(\varnothing)\). Here \(p_y=1/2\) and all the stipulated pairs have equal pair weights. Replacing Q with the genuine singleton {y} of the same weight gives a true UC family, and an actual positive isotone law with unchanged total mass and y marginal, all other marginals weakly decreased, and every point in \(Q-\{y\}\) strictly decreased or no longer supported.
+
+In particular, strict \(p_y<1/2\) always gives case 1. Thus no minimum-support globally strict weighted obstruction can have such a one-hole singleton. The same proof works with a true block of simultaneous twin points in place of the singleton, after authentic occurrence compression.
+
+**Proof.** Writing H for the actual y-free rows and C for the original y-bearing extras with no true \(A+y\) counterpart \(A\in H-\{\varnothing\}\), the exact old paid signed excess is
+\[
+ \sum_{\varnothing\ne A\in H}\bigl(w(A+y)-w(A)\bigr)
+       +\sum_{Q\in C}w(Q)-w(\varnothing).
+\]
+All pair differences are nonnegative and every extra has weight at least \(w(\varnothing)>0\). Weak y implies that there is at most one extra. If there is one, all pair differences vanish, its weight equals \(w(\varnothing)\), and y is exactly half. If there is none, true exterior projection is just H, and the weight assigned in case 1 is monotone: a comparable pair of nonempty A,B has both its bare comparisons and both its paired comparisons, while empty weight is at most every nonempty weight. Literal grouped masses preserve every retained marginal exactly.
+
+For case 2, \(F^+=F\cup\{\{y\}\}\) is genuinely UC by the one-hole premise. Q is union-irreducible there. Indeed for any putative union of proper actual \(F^+\)-rows equal to Q, replace y-bearing operands other than {y} by their genuine old y-free counterparts (all are different from the sole extra Q), replace the new singleton operand by genuine old empty, and retain old y-free operands. The old union closure would yield \(Q-y\in F\), a contradiction. Thus \(F^+-\{Q\}\) remains genuinely UC. Assign the new singleton true minimum weight \(w(\varnothing)\), leaving all other remaining weights unchanged. Its own old or new comparisons are then monotone, and removing Q introduced no new comparison. Q properly contains the new singleton, so each of its deleted exterior occurrences weighs exactly this positive quantity, and paired target count and total mass stay exactly fixed. □
+
+The exchange is stronger than mere completion: keeping the old Q and only adding the missing singleton can force strict paid excess. In a product construction with multiple independent paid factors the missing meet can contain many distinct protected coordinates while every old row above it is reducible across factors; so case 2 is not a licence to assume a single actual donor for each many-coordinate missing meet. A proof exploiting simultaneous global strictness of all coordinates, without the one-hole shift premise, remains open.
